@@ -1,0 +1,4 @@
+Linux ACCOUNT SIT UP
+git config --list (check email and username)
+git config --global user.name (sit your user name)
+git config -- global user.email (sit your email address)
